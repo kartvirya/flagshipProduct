@@ -25,6 +25,11 @@ sio = socketio.Server(
         "http://192.168.1.71:3001",
         "http://192.168.1.71:3002",
         "http://192.168.1.71:5174",
+        "http://192.168.18.102:3000",
+        "http://192.168.18.102:5173",
+        "http://192.168.18.102:3001",
+        "http://192.168.18.102:3002",
+        "http://192.168.18.102:5174",
     ],
     async_mode='eventlet'
 )
@@ -327,4 +332,4 @@ if __name__ == '__main__':
     print("=" * 50)
     
     # Run the Socket.IO server
-    eventlet.wsgi.server(eventlet.listen(('', 8001)), app)
+    eventlet.wsgi.server(eventlet.listen(('0.0.0.0', 8001)), app)
